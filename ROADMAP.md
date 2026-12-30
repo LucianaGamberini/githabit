@@ -17,7 +17,7 @@ Marca cada casilla con `[x]` cuando la completes.
 - [x] Primer commit con `README.md`, `CLAUDE.md` y `ROADMAP.md`
 
 ## Fase 1: Dominio (lógica pura + tests)
-- [ ] Crear el proyecto con Vite + Svelte + TypeScript
+- [x] Crear el proyecto con Vite + Svelte + TypeScript
 - [ ] Configurar ESLint, Prettier y Vitest
 - [ ] Modelar `Habit` y `CheckIn`
 - [ ] Función que calcula la intensidad (nivel de color 0–4) de un día
