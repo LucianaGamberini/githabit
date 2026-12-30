@@ -13,8 +13,8 @@ Marca cada casilla con `[x]` cuando la completes.
 - [x] Instalar Node.js (LTS) y verificar con `node -v`
 - [x] Verificar Git (`git --version`) y configurar nombre y correo
 - [x] Instalar VS Code y las extensiones Svelte, ESLint y Prettier
-- [ ] Crear una cuenta en GitHub y el repositorio `githabit`
-- [ ] Primer commit con `README.md`, `CLAUDE.md` y `ROADMAP.md`
+- [x] Crear una cuenta en GitHub y el repositorio `githabit`
+- [x] Primer commit con `README.md`, `CLAUDE.md` y `ROADMAP.md`
 
 ## Fase 1: Dominio (lógica pura + tests)
 - [ ] Crear el proyecto con Vite + Svelte + TypeScript
