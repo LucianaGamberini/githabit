@@ -21,7 +21,7 @@ Marca cada casilla con `[x]` cuando la completes.
 ## Fase 1: Dominio (lógica pura + tests)
 
 - [x] Crear el proyecto con Vite + Svelte + TypeScript
-- [ ] Configurar ESLint, Prettier y Vitest
+- [x] Configurar ESLint, Prettier y Vitest
 - [ ] Modelar `Habit` y `CheckIn`
 - [ ] Función que calcula la intensidad (nivel de color 0–4) de un día
 - [ ] Función que genera la cuadrícula de las últimas N semanas
