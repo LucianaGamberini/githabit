@@ -56,6 +56,8 @@ Marca cada casilla con `[x]` cuando la completes.
 ## Fase 6: Personalización
 
 - [ ] Elegir la paleta de colores de la cuadrícula
+- [ ] Frecuencia por días específicos (ej. "Gimnasio" solo lunes y miércoles); los días
+      que no tocan no cuentan como "no cumplido"
 
 ## Fase 7: Recordatorios
 
