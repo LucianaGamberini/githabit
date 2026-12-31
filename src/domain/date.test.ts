@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { addDays } from './date'
+import { addDays, getWeekday } from './date'
 
 describe('addDays', () => {
   it('suma un día dentro del mismo mes', () => {
@@ -19,5 +19,20 @@ describe('addDays', () => {
   })
   it('retrocede un año al restar un día al primer día del año', () => {
     expect(addDays('2026-01-01', -1)).toBe('2025-12-31')
+  })
+})
+
+describe('getWeekday', () => {
+  it('devuelve 0 para un lunes (primer día de la semana)', () => {
+    expect(getWeekday('2026-12-28')).toBe(0)
+  })
+  it('devuelve 3 para un jueves (mitad de la semana)', () => {
+    expect(getWeekday('2026-12-31')).toBe(3)
+  })
+  it('devuelve 6 para un domingo (último día de la semana)', () => {
+    expect(getWeekday('2027-01-03')).toBe(6)
+  })
+  it('vuelve a 0 en el lunes que sigue a un domingo', () => {
+    expect(getWeekday('2027-01-04')).toBe(0)
   })
 })

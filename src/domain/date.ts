@@ -12,3 +12,14 @@ export function addDays(date: string, days: number): string {
   d.setUTCDate(d.getUTCDate() + days)
   return d.toISOString().slice(0, 10)
 }
+
+/**
+ * Obtiene el día de la semana correspondiente a una fecha dada.
+ * @param date - Fecha de la cual obtener el día de la semana, en formato "AAAA-MM-DD".
+ * @returns - Número representando el día de la semana (0 para lunes, 6 para domingo).
+ */
+export function getWeekday(date: string): number {
+  const d = new Date(date + 'T00:00:00Z')
+  const sundayBasedDay = d.getUTCDay()
+  return sundayBasedDay === 0 ? 6 : sundayBasedDay - 1
+}
