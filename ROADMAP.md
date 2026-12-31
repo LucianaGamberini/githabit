@@ -3,6 +3,7 @@
 Marca cada casilla con `[x]` cuando la completes.
 
 ## Decisiones de diseño
+
 - [x] Tipo de visualización: **híbrido**. Cuadrícula global (color según el % de hábitos
       completados en el día) en la pantalla principal y en el widget; cuadrícula individual
       por hábito, con su propio color, al tocarlo.
@@ -10,6 +11,7 @@ Marca cada casilla con `[x]` cuando la completes.
       (ej. "Leer 10 páginas").
 
 ## Fase 0: Herramientas
+
 - [x] Instalar Node.js (LTS) y verificar con `node -v`
 - [x] Verificar Git (`git --version`) y configurar nombre y correo
 - [x] Instalar VS Code y las extensiones Svelte, ESLint y Prettier
@@ -17,6 +19,7 @@ Marca cada casilla con `[x]` cuando la completes.
 - [x] Primer commit con `README.md`, `CLAUDE.md` y `ROADMAP.md`
 
 ## Fase 1: Dominio (lógica pura + tests)
+
 - [x] Crear el proyecto con Vite + Svelte + TypeScript
 - [ ] Configurar ESLint, Prettier y Vitest
 - [ ] Modelar `Habit` y `CheckIn`
@@ -25,6 +28,7 @@ Marca cada casilla con `[x]` cuando la completes.
 - [ ] Tests de todo lo anterior
 
 ## Fase 2: UI local
+
 - [ ] Definir la interfaz `HabitRepository` (capa application)
 - [ ] Implementación con `localStorage` (capa infrastructure)
 - [ ] Casos de uso: crear hábito, marcar o desmarcar, obtener la cuadrícula
@@ -32,25 +36,31 @@ Marca cada casilla con `[x]` cuando la completes.
 - [ ] Componente: cuadrícula estilo GitHub
 
 ## Fase 3: Deploy
+
 - [ ] Workflow de GitHub Actions: lint + tests + build
 - [ ] Publicación automática en GitHub Pages
 
 ## Fase 4: PWA
+
 - [ ] Manifest e íconos
 - [ ] Service worker (funciona offline)
 - [ ] Instalar en el iPhone y el iPad ("Agregar a inicio")
 
 ## Fase 5: Supabase y sincronización
+
 - [ ] Crear el proyecto y las tablas en Supabase
 - [ ] Reglas RLS (solo tú puedes ver tus datos)
 - [ ] Login con magic link
 - [ ] `SupabaseHabitRepository` que reemplaza al de localStorage
 
 ## Fase 6: Personalización
+
 - [ ] Elegir la paleta de colores de la cuadrícula
 
 ## Fase 7: Recordatorios
+
 - [ ] Automatización diaria en Atajos de iOS que abre la app
 
 ## Fase 8: Widget
+
 - [ ] Script de Scriptable que lee tus datos y dibuja la cuadrícula
