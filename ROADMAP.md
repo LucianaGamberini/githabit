@@ -22,7 +22,7 @@ Marca cada casilla con `[x]` cuando la completes.
 
 - [x] Crear el proyecto con Vite + Svelte + TypeScript
 - [x] Configurar ESLint, Prettier y Vitest
-- [ ] Modelar `Habit` y `CheckIn`
+- [x] Modelar `Habit` y `CheckIn`
 - [ ] Función que calcula la intensidad (nivel de color 0–4) de un día
 - [ ] Función que genera la cuadrícula de las últimas N semanas
 - [ ] Tests de todo lo anterior
@@ -56,6 +56,8 @@ Marca cada casilla con `[x]` cuando la completes.
 ## Fase 6: Personalización
 
 - [ ] Elegir la paleta de colores de la cuadrícula
+- [ ] Frecuencia por días específicos (ej. "Gimnasio" solo lunes y miércoles); los días
+      que no tocan no cuentan como "no cumplido"
 
 ## Fase 7: Recordatorios
 
