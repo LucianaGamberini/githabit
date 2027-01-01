@@ -24,8 +24,8 @@ Marca cada casilla con `[x]` cuando la completes.
 - [x] Configurar ESLint, Prettier y Vitest
 - [x] Modelar `Habit` y `CheckIn`
 - [x] Función que calcula la intensidad (nivel de color 0–4) de un día
-- [ ] Función que genera la cuadrícula de las últimas N semanas
-- [ ] Tests de todo lo anterior
+- [x] Función que genera la cuadrícula de las últimas N semanas
+- [x] Tests de todo lo anterior
 
 ## Fase 2: UI local
 
