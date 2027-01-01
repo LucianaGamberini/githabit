@@ -24,8 +24,8 @@ Marca cada casilla con `[x]` cuando la completes.
 - [x] Configurar ESLint, Prettier y Vitest
 - [x] Modelar `Habit` y `CheckIn`
 - [x] Función que calcula la intensidad (nivel de color 0–4) de un día
-- [ ] Función que genera la cuadrícula de las últimas N semanas
-- [ ] Tests de todo lo anterior
+- [x] Función que genera la cuadrícula de las últimas N semanas
+- [x] Tests de todo lo anterior
 
 ## Fase 2: UI local
 
@@ -58,6 +58,8 @@ Marca cada casilla con `[x]` cuando la completes.
 - [ ] Elegir la paleta de colores de la cuadrícula
 - [ ] Frecuencia por días específicos (ej. "Gimnasio" solo lunes y miércoles); los días
       que no tocan no cuentan como "no cumplido"
+- [ ] Vista del año completo (1 de enero a 31 de diciembre); los días fuera del año y los
+      días futuros se muestran del color del fondo
 
 ## Fase 7: Recordatorios
 
