@@ -29,8 +29,8 @@ Marca cada casilla con `[x]` cuando la completes.
 
 ## Fase 2: UI local
 
-- [ ] Definir la interfaz `HabitRepository` (capa application)
-- [ ] Implementación con `localStorage` (capa infrastructure)
+- [x] Definir la interfaz `HabitRepository` (capa application)
+- [x] Implementación con `localStorage` (capa infrastructure)
 - [ ] Casos de uso: crear hábito, marcar o desmarcar, obtener la cuadrícula
 - [ ] Pantalla: lista de hábitos de hoy
 - [ ] Componente: cuadrícula estilo GitHub
